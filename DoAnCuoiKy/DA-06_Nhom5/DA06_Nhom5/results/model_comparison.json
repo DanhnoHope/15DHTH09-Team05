@@ -1,0 +1,12 @@
+[
+  {
+    "Model":"Softmax Regression (NumPy)",
+    "Accuracy":0.9349593496,
+    "Macro_F1":0.7195030877
+  },
+  {
+    "Model":"Logistic Regression (Scikit-learn)",
+    "Accuracy":0.9268292683,
+    "Macro_F1":0.7330735931
+  }
+]

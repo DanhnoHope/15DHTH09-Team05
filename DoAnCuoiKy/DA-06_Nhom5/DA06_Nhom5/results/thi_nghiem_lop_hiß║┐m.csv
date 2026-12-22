@@ -1,0 +1,11 @@
+﻿target_rare_samples,actual_train_rare_samples,method,n_components,accuracy,macro_f1,resampling
+7,7,PCA,12,0.926829268292683,0.7330735930735932,bootstrap_with_replacement
+7,7,LDA,4,0.926829268292683,0.6740485422949878,bootstrap_with_replacement
+10,10,PCA,12,0.926829268292683,0.7330735930735932,bootstrap_with_replacement
+10,10,LDA,4,0.9186991869918699,0.661962481962482,bootstrap_with_replacement
+15,15,PCA,12,0.926829268292683,0.7330735930735932,bootstrap_with_replacement
+15,15,LDA,4,0.9186991869918699,0.6530735930735931,bootstrap_with_replacement
+20,20,PCA,12,0.926829268292683,0.7330735930735932,bootstrap_with_replacement
+20,20,LDA,4,0.9186991869918699,0.661962481962482,bootstrap_with_replacement
+30,30,PCA,12,0.926829268292683,0.7330735930735932,bootstrap_with_replacement
+30,30,LDA,4,0.9186991869918699,0.6540836940836942,bootstrap_with_replacement

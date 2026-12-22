@@ -1,0 +1,60 @@
+=== TỔNG QUAN ===
+so_dong: 615
+so_cot: 14
+tong_o_NA: 31
+so_dong_co_NA: 26
+so_ban_ghi_trung_lap: 0
+nhan_la: []
+
+=== SỐ MẪU THEO LỚP ===
+                   lop  so_mau  ty_le_%  ti_so_so_voi_lop_lon_nhat
+         0=Blood Donor     533    86.67                        1.0
+0s=suspect Blood Donor       7     1.14                       76.1
+           1=Hepatitis      24     3.90                       22.2
+            2=Fibrosis      21     3.41                       25.4
+           3=Cirrhosis      30     4.88                       17.8
+
+=== KIỂU DỮ LIỆU & NA ===
+     cot kieu_du_lieu  so_gia_tri_khac_nhau  so_NA  ty_le_NA_%
+       X        int64                   615      0        0.00
+Category          str                     5      0        0.00
+     Age        int64                    49      0        0.00
+     Sex          str                     2      0        0.00
+     ALB      float64                   189      1        0.16
+     ALP      float64                   414     18        2.93
+     ALT      float64                   341      1        0.16
+     AST      float64                   297      0        0.00
+     BIL      float64                   188      0        0.00
+     CHE      float64                   407      0        0.00
+    CHOL      float64                   313     10        1.63
+    CREA      float64                   117      0        0.00
+     GGT      float64                   358      0        0.00
+    PROT      float64                   198      1        0.16
+
+=== NA THEO LỚP ===
+                   lop  ALB  ALP  ALT  CHOL  PROT  so_dong_co_NA  so_mau_lop
+         0=Blood Donor    0    0    0     7     0              7         533
+0s=suspect Blood Donor    0    0    0     0     0              0           7
+           1=Hepatitis    0    3    1     0     0              4          24
+            2=Fibrosis    0    9    0     1     0              9          21
+           3=Cirrhosis    1    6    0     2     1              6          30
+
+=== 8 CẶP TƯƠNG QUAN MẠNH NHẤT ===
+bien_1 bien_2      r   |r|
+  PROT    ALB  0.557 0.557
+   GGT    AST  0.491 0.491
+   GGT    ALP  0.455 0.455
+  CHOL    CHE  0.425 0.425
+   CHE    ALB  0.376 0.376
+   CHE    BIL -0.333 0.333
+   BIL    AST  0.312 0.312
+  PROT    CHE  0.295 0.295
+
+=== GIỚI TÍNH THEO LỚP ===
+Sex                       f    m
+Category                        
+0=Blood Donor           215  318
+0s=suspect Blood Donor    1    6
+1=Hepatitis               4   20
+2=Fibrosis                8   13
+3=Cirrhosis              10   20

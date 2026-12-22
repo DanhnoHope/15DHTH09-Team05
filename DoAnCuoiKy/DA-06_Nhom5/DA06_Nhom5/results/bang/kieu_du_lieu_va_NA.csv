@@ -1,0 +1,15 @@
+cot,kieu_du_lieu,so_gia_tri_khac_nhau,so_NA,ty_le_NA_%
+X,int64,615,0,0.0
+Category,str,5,0,0.0
+Age,int64,49,0,0.0
+Sex,str,2,0,0.0
+ALB,float64,189,1,0.16
+ALP,float64,414,18,2.93
+ALT,float64,341,1,0.16
+AST,float64,297,0,0.0
+BIL,float64,188,0,0.0
+CHE,float64,407,0,0.0
+CHOL,float64,313,10,1.63
+CREA,float64,117,0,0.0
+GGT,float64,358,0,0.0
+PROT,float64,198,1,0.16

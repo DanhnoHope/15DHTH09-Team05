@@ -1,0 +1,3 @@
+Mô hình,Accuracy,Macro-F1
+Softmax Regression (NumPy),0.9349593495934959,0.7195030877495332
+Logistic Regression (Scikit-learn),0.926829268292683,0.7330735930735932

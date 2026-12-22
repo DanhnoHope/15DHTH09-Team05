@@ -1,0 +1,6 @@
+﻿,0=Blood Donor,0s=suspect Blood Donor,1=Hepatitis,2=Fibrosis,3=Cirrhosis
+0=Blood Donor,102,0,4,0,1
+0s=suspect Blood Donor,0,1,0,0,0
+1=Hepatitis,1,0,3,1,0
+2=Fibrosis,0,0,0,4,0
+3=Cirrhosis,0,1,0,1,4
