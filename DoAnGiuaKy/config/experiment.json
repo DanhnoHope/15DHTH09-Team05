@@ -1,0 +1,20 @@
+{
+  "project": "HR-15 ASAP - Thanh vien 4",
+  "experiment": "sim2sim baseline vs residual action model",
+  "duration": 5.0,
+  "dt": 0.002,
+  "seeds": [0, 1, 2, 3, 4],
+  "source_engine": "mujoco_c (MuJoCo 3.3.7, C solver template Newton, Euler integrator)",
+  "target_engine": "mjx_jax (mujoco-mjx 3.3.7, same model, jax scan)",
+  "robot": "biped6 - simplified biped, 7 actuated joints + free root (NOT Unitree G1)",
+  "task": "squat-stand trajectory tracking with PD controller on a nominal reference motion",
+  "perturbation": {
+    "mass_scale": 1.12,
+    "friction_scale": 0.55,
+    "damping_scale": 1.8,
+    "armature_scale": 2.0
+  },
+  "fall_height_m": 0.55,
+  "posture_threshold_m": 0.05,
+  "note": "duration/duration_sec: reference motion uses one full squat cycle over the episode."
+}

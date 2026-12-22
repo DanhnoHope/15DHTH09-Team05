@@ -1,0 +1,163 @@
+{
+  "config": {
+    "project": "HR-15 ASAP - Thanh vien 4",
+    "experiment": "sim2sim baseline vs residual action model",
+    "duration": 5.0,
+    "dt": 0.002,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_engine": "mujoco_c (MuJoCo 3.3.7, C solver template Newton, Euler integrator)",
+    "target_engine": "mjx_jax (mujoco-mjx 3.3.7, same model, jax scan)",
+    "robot": "biped6 - simplified biped, 7 actuated joints + free root (NOT Unitree G1)",
+    "task": "squat-stand trajectory tracking with PD controller on a nominal reference motion",
+    "perturbation": {
+      "mass_scale": 1.12,
+      "friction_scale": 0.55,
+      "damping_scale": 1.8,
+      "armature_scale": 2.0
+    },
+    "fall_height_m": 0.55,
+    "posture_threshold_m": 0.05,
+    "note": "duration/duration_sec: reference motion uses one full squat cycle over the episode."
+  },
+  "stage": "coarse",
+  "grid": [
+    {
+      "wq": 0.0,
+      "wp": 0.0,
+      "wde": 0.0,
+      "train_E_mpjpe_m": 0.069429053723172
+    },
+    {
+      "wq": 0.0,
+      "wp": 0.0,
+      "wde": 6.0,
+      "train_E_mpjpe_m": 0.015315005382007148
+    },
+    {
+      "wq": 0.0,
+      "wp": 0.0,
+      "wde": 12.0,
+      "train_E_mpjpe_m": 0.01629201481997845
+    },
+    {
+      "wq": 0.0,
+      "wp": 10.0,
+      "wde": 0.0,
+      "train_E_mpjpe_m": 0.01391830169412813
+    },
+    {
+      "wq": 0.0,
+      "wp": 10.0,
+      "wde": 6.0,
+      "train_E_mpjpe_m": 0.018816411414089254
+    },
+    {
+      "wq": 0.0,
+      "wp": 10.0,
+      "wde": 12.0,
+      "train_E_mpjpe_m": 0.021882395897644773
+    },
+    {
+      "wq": 0.0,
+      "wp": 20.0,
+      "wde": 0.0,
+      "train_E_mpjpe_m": 0.021306078699937236
+    },
+    {
+      "wq": 0.0,
+      "wp": 20.0,
+      "wde": 6.0,
+      "train_E_mpjpe_m": 0.023310355616790856
+    },
+    {
+      "wq": 0.0,
+      "wp": 20.0,
+      "wde": 12.0,
+      "train_E_mpjpe_m": 0.024743427436929952
+    },
+    {
+      "wq": 4.0,
+      "wp": 0.0,
+      "wde": 0.0,
+      "train_E_mpjpe_m": 0.2110506203645841
+    },
+    {
+      "wq": 4.0,
+      "wp": 0.0,
+      "wde": 6.0,
+      "train_E_mpjpe_m": 0.14679399383966554
+    },
+    {
+      "wq": 4.0,
+      "wp": 0.0,
+      "wde": 12.0,
+      "train_E_mpjpe_m": 0.057953929985448425
+    },
+    {
+      "wq": 4.0,
+      "wp": 10.0,
+      "wde": 0.0,
+      "train_E_mpjpe_m": 0.11412565334781348
+    },
+    {
+      "wq": 4.0,
+      "wp": 10.0,
+      "wde": 6.0,
+      "train_E_mpjpe_m": 0.019046505987912826
+    },
+    {
+      "wq": 4.0,
+      "wp": 10.0,
+      "wde": 12.0,
+      "train_E_mpjpe_m": 0.01906684308276498
+    },
+    {
+      "wq": 4.0,
+      "wp": 20.0,
+      "wde": 0.0,
+      "train_E_mpjpe_m": 0.04056683311281038
+    },
+    {
+      "wq": 4.0,
+      "wp": 20.0,
+      "wde": 6.0,
+      "train_E_mpjpe_m": 0.030811343451556162
+    },
+    {
+      "wq": 4.0,
+      "wp": 20.0,
+      "wde": 12.0,
+      "train_E_mpjpe_m": 0.027695500231844947
+    }
+  ],
+  "best_coef": {
+    "wq": 0.0,
+    "wp": 10.0,
+    "wde": 0.0
+  },
+  "train_seeds": [
+    0,
+    1,
+    2
+  ],
+  "val_seeds": [
+    3,
+    4
+  ],
+  "train": {
+    "baseline_mm": 69.429053723172,
+    "residual_mm": 13.918301694128129,
+    "reduction_pct": 79.95320266120393
+  },
+  "validation": {
+    "baseline_mm": 27.49379349860844,
+    "residual_mm": 17.00140646644186,
+    "reduction_pct": 38.16274764956548
+  }
+}
